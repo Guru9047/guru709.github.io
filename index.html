@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guru M – EV and Electronics Testing Engineer</title>
+<meta name="description" content="Portfolio of Guru M, an Electronics and Communication Engineering graduate with experience in EV motor and controller testing, troubleshooting and technical reporting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #eef2f4;
+    --ink: #14212b;
+    --muted: #4d5f6c;
+    --rule: #c5d0d7;
+    --phase-a: #d9822b;
+    --phase-b: #1c8c82;
+    --phase-c: #2d5fc4;
+    --link: #2d5fc4;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  a { color: var(--link); text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--phase-a); outline-offset: 3px; }
+
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+  /* Hero */
+  .hero { padding: 72px 0 0; }
+  .hero h1 {
+    font-family: "Archivo", "Arial Black", Arial, sans-serif;
+    font-weight: 800;
+    font-size: clamp(3.2rem, 11vw, 6.5rem);
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    margin: 0 0 20px;
+  }
+  .hero .role { font-size: 1.3rem; color: var(--muted); margin: 0 0 8px; max-width: 34ch; }
+  .hero .where { margin: 0; color: var(--muted); font-size: 1rem; }
+
+  /* Sections */
+  section { padding: 64px 0 0; }
+  h2 {
+    font-family: "Archivo", Arial, sans-serif;
+    font-weight: 800;
+    font-size: 1.9rem;
+    letter-spacing: -0.01em;
+    margin: 0 0 20px;
+  }
+  p { margin: 0 0 1em; max-width: 62ch; }
+
+  /* Experience timeline: a real sequence, so a rail is meaningful */
+  .timeline { list-style: none; margin: 0; padding: 0 0 0 28px; border-left: 3px solid var(--phase-c); }
+  .timeline li { position: relative; padding-bottom: 36px; }
+  .timeline li:last-child { padding-bottom: 0; }
+  .timeline li::before {
+    content: ""; position: absolute; left: -37px; top: 8px;
+    width: 15px; height: 15px; border-radius: 50%;
+    background: var(--paper); border: 3px solid var(--phase-c);
+  }
+  .timeline li.current::before { background: var(--phase-c); }
+  .timeline h3 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; font-size: 1.25rem; margin: 0; }
+  .timeline .org { color: var(--muted); margin: 2px 0 12px; font-size: 1rem; }
+  .timeline ul { margin: 0; padding-left: 1.1em; }
+  .timeline li li { padding: 0 0 4px; }
+  .timeline li li::before { display: none; }
+  .award { margin-top: 12px; padding-left: 12px; border-left: 3px solid var(--phase-a); }
+
+  /* Skills as a definition list */
+  dl { margin: 0; }
+  dt { font-weight: 600; margin-top: 18px; }
+  dd { margin: 2px 0 0; color: var(--muted); max-width: 62ch; }
+  dl > dt:first-child { margin-top: 0; }
+
+  .edu strong { font-family: "Archivo", Arial, sans-serif; font-weight: 800; }
+
+  /* Contact */
+  .contact a.mail {
+    display: inline-block; font-family: "Archivo", Arial, sans-serif; font-weight: 800;
+    font-size: clamp(1.3rem, 5vw, 2rem); word-break: break-all; color: var(--ink);
+    text-decoration-color: var(--phase-b); text-decoration-thickness: 4px;
+  }
+  .contact a.mail:hover { color: var(--link); }
+
+  footer { margin-top: 80px; padding: 24px 0 40px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.95rem; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Guru M</h1>
+    <p class="role">Electronics and communication engineer focused on EV motor testing and troubleshooting.</p>
+    <p class="where">Kallakurichi, Tamil Nadu. Working in Chennai.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I test and fix electronic equipment. I have two and a half years of experience: one and a half years testing EV motors and motor controllers in R&amp;D, and one year servicing industrial weighing equipment.</p>
+    <p>I record test results carefully, write clear reports, and find the cause of a fault before changing parts. I want to keep working in electronics testing and EV technology, where better testing leads to better products.</p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ol class="timeline">
+      <li class="current">
+        <h3>Service Engineer</h3>
+        <p class="org">ESSAE, Maraimalai Nagar, Chennai. December 2025 to present.</p>
+        <ul>
+          <li>Service and troubleshoot weighing equipment so it stays reliable in daily use.</li>
+          <li>Diagnose faults in weighing machines and fix them on time.</li>
+          <li>Resolve customer equipment problems and help customers get the most from their machines.</li>
+          <li>Run equipment tests and functional checks, and help with machine setup.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>R&amp;D Engineer, EV Testing Team</h3>
+        <p class="org">Sona Comstar</p>
+        <ul>
+          <li>Tested EV motors and their performance to measure operating efficiency.</li>
+          <li>Tested EV motor controllers to check them against their performance specifications.</li>
+          <li>Found performance issues during testing, which supported quality control.</li>
+          <li>Helped test and troubleshoot electronic equipment for reliability.</li>
+          <li>Recorded results and wrote test reports and technical documents in Microsoft Excel.</li>
+        </ul>
+        <p class="award"><strong>Spot Award</strong> for extra support during testing activities.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl>
+      <dt>Testing</dt>
+      <dd>EV motor testing, performance testing, troubleshooting.</dd>
+      <dt>Service and hardware</dt>
+      <dd>Equipment calibration, weighing equipment servicing, part replacement, equipment handling.</dd>
+      <dt>Documentation</dt>
+      <dd>Technical documentation, data recording, Microsoft Excel.</dd>
+      <dt>Languages</dt>
+      <dd>Tamil (native), English (working proficiency).</dd>
+    </dl>
+  </section>
+
+  <section id="education" class="edu">
+    <h2>Education</h2>
+    <p><strong>B.E. Electronics and Communication Engineering</strong><br>
+    V.R.S. College of Engineering and Technology, Arasur. Graduated March 2024, CGPA 7.2/10.</p>
+    <p>Outside work: I played District-level Under-19 football and was selected at state level.</p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>I am open to roles in electronics testing, EV technology and troubleshooting.</p>
+    <p><a class="mail" href="mailto:guru709464@gmail.com">guru709464@gmail.com</a></p>
+    <p><a href="Guru_M_Resume_.pdf">Download my resume (PDF)</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">&copy; <span id="year"></span> Guru M</div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
